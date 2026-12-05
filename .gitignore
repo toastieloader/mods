@@ -1,0 +1,9 @@
+# Closed source. The repo publishes packed builds only.
+mods/
+node_modules/
+build/
+*.exe
+
+# Released builds are tracked.
+!dist/
+!dist/*.tfm
