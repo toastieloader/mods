@@ -7,8 +7,8 @@ The current builds are attached to [Releases](../../releases):
 - **Attempt Log** 1.4.0: per-level attempts, clears, best, target, deaths and the best 20 replays, saved on this PC.
 - **Dark Theme** 1.4.0: a dark theme for every menu, following the game's Dark mode setting.
 - **Death Markers** 1.3.0: death hotspots, cause colours and a recap after every death.
-- **Frame Stepper** 1.4.0: freeze the simulation and step it one frame at a time.
-- **Hitbox Viewer** 1.3.0: see the collision boxes the game actually uses.
+- **Frame Stepper** 1.5.0: freeze the simulation and step it one frame at a time; runs that use it are unranked.
+- **Hitbox Viewer** 1.4.0: see the collision boxes the game actually uses; boxes shown during a run make it unranked.
 - **Personal Ghost** 1.4.0: race your own best run, saved on this PC.
 - **Practice Mode** 1.3.0: full-level checkpoints, with no uploads or best times while practice is on.
 - **Slow Motion** 1.4.0: slow the whole simulation down for practice, down to 25%.
