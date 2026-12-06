@@ -2,9 +2,18 @@
 
 Our mods for Toast Flipper.
 
-Nothing is published right now. New builds are added to
-[Releases](../../releases) when they are ready, and the same list is what Browse
-inside the game reads.
+The current builds are attached to [Releases](../../releases):
+
+- **Attempt Log** 1.4.0: per-level attempts, clears, best, target, deaths and the best 20 replays, saved on this PC.
+- **Dark Theme** 1.4.0: a dark theme for every menu, following the game's Dark mode setting.
+- **Death Markers** 1.3.0: death hotspots, cause colours and a recap after every death.
+- **Frame Stepper** 1.4.0: freeze the simulation and step it one frame at a time.
+- **Hitbox Viewer** 1.3.0: see the collision boxes the game actually uses.
+- **Personal Ghost** 1.4.0: race your own best run, saved on this PC.
+- **Practice Mode** 1.3.0: full-level checkpoints, with no uploads or best times while practice is on.
+- **Slow Motion** 1.4.0: slow the whole simulation down for practice, down to 25%.
+
+Each release is tagged `<mod>@<version>` and carries the packed `.tfm` file.
 
 ## How to install one
 
