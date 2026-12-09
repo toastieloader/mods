@@ -4,18 +4,19 @@ Our mods for Toast Flipper.
 
 The current builds are attached to [Releases](../../releases):
 
-- **Attempt Log** 1.5.0: per-level attempts, clears, best, target, deaths and the best 20 replays, saved on this PC.
-- **Dark Theme** 1.5.0: a dark theme for every menu, following the game's Dark mode setting.
-- **Death Markers** 1.4.0: death hotspots, cause colours and a recap after every death.
-- **Frame Stepper** 1.6.0: freeze the simulation and step it one frame at a time; runs that use it are unranked.
-- **Hitbox Viewer** 1.5.0: see the collision boxes the game actually uses; boxes shown during a run make it unranked.
-- **Personal Ghost** 1.5.0: race your own best run, saved on this PC.
-- **Practice Mode** 1.4.0: full-level checkpoints, with no uploads or best times while practice is on.
-- **Slow Motion** 1.5.0: slow the whole simulation down for practice, down to 25%.
+- **Attempt Log** 1.5.1: per-level attempts, clears, best, target, deaths and the best 20 replays, saved on this PC.
+- **Dark Theme** 1.5.1: a dark theme for every menu, following the game's Dark mode setting.
+- **Death Markers** 1.4.1: death hotspots, cause colours and a recap after every death.
+- **Frame Stepper** 1.6.1: freeze the simulation and step it one frame at a time; runs that use it are unranked.
+- **Hitbox Viewer** 1.5.1: see the collision boxes the game actually uses; boxes shown during a run make it unranked.
+- **Personal Ghost** 1.5.1: race your own best run, saved on this PC.
+- **Practice Mode** 1.4.1: full-level checkpoints, with no uploads or best times while practice is on.
+- **Slow Motion** 1.5.1: slow the whole simulation down for practice, down to 25%.
 
 Each release is tagged `<mod>@<version>` and carries the packed `.tfm` file.
 Every mod carries all nine game languages, and its text follows the language
-chosen in the game. Use Toastie 1.8.0 or newer.
+chosen in the game. The About page and the changelog are translated too. Use
+Toastie 1.8.0 or newer.
 
 ## How to install one
 
